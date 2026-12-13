@@ -1,0 +1,490 @@
+{
+  "en_00_clean.png": {
+    "merchant": "QUICKFUEL STATION",
+    "date": "Jan 12, 2026",
+    "total": "$38.00",
+    "tax": null,
+    "line_items": [
+      "Fish & Chips",
+      "T-Shirt",
+      "Latte"
+    ]
+  },
+  "en_01_clean.png": {
+    "merchant": "URBAN THREADS",
+    "date": "Apr 03, 2026",
+    "total": "$10.74",
+    "tax": null,
+    "line_items": [
+      "Orange Juice",
+      "Notebook A5"
+    ]
+  },
+  "en_02_lowres.jpg": {
+    "merchant": "MAPLE STREET MARKET",
+    "date": "Jan 08, 2026",
+    "total": "$18.25",
+    "tax": null,
+    "line_items": [
+      "Orange Juice",
+      "Fish & Chips"
+    ]
+  },
+  "en_03_photo.jpg": {
+    "merchant": "HARBOR FISH & CHIPS",
+    "date": "Mar 14, 2026",
+    "total": "$51.99",
+    "tax": null,
+    "line_items": [
+      "Latte",
+      "Batteries AA 4pk",
+      "T-Shirt",
+      "Fish & Chips",
+      "Bagel",
+      "Croissant"
+    ]
+  },
+  "en_04_clean.png": {
+    "merchant": "BLUE DOOR CAFE",
+    "date": "Jan 19, 2026",
+    "total": "$32.47",
+    "tax": null,
+    "line_items": [
+      "Ibuprofen 200mg",
+      "Orange Juice",
+      "Sparkling Water",
+      "Croissant",
+      "Notebook A5",
+      "Batteries AA 4pk"
+    ]
+  },
+  "en_05_clean.png": {
+    "merchant": "BLUE DOOR CAFE",
+    "date": "Mar 10, 2026",
+    "total": "$49.93",
+    "tax": "$3.70",
+    "line_items": [
+      "Notebook A5",
+      "Side Salad",
+      "Orange Juice",
+      "Fish & Chips",
+      "USB-C Cable",
+      "Bagel"
+    ]
+  },
+  "en_06_lowres.jpg": {
+    "merchant": "MAPLE STREET MARKET",
+    "date": "Apr 11, 2026",
+    "total": "$14.03",
+    "tax": "$1.04",
+    "line_items": [
+      "Bagel",
+      "Notebook A5",
+      "Croissant"
+    ]
+  },
+  "en_07_photo.jpg": {
+    "merchant": "HARBOR FISH & CHIPS",
+    "date": "Feb 16, 2026",
+    "total": "$53.23",
+    "tax": null,
+    "line_items": [
+      "Ibuprofen 200mg",
+      "Batteries AA 4pk",
+      "Croissant",
+      "T-Shirt",
+      "Fish & Chips"
+    ]
+  },
+  "en_08_clean.png": {
+    "merchant": "HARBOR FISH & CHIPS",
+    "date": "Mar 23, 2026",
+    "total": "$12.68",
+    "tax": "$0.94",
+    "line_items": [
+      "Orange Juice",
+      "Batteries AA 4pk"
+    ]
+  },
+  "en_09_clean.png": {
+    "merchant": "QUICKFUEL STATION",
+    "date": "Jan 02, 2026",
+    "total": "$26.99",
+    "tax": "$2.00",
+    "line_items": [
+      "Side Salad",
+      "Batteries AA 4pk",
+      "Bagel",
+      "Croissant",
+      "Orange Juice",
+      "Sparkling Water"
+    ]
+  },
+  "en_10_lowres.jpg": {
+    "merchant": "HARBOR FISH & CHIPS",
+    "date": "Mar 01, 2026",
+    "total": "$43.99",
+    "tax": "$3.26",
+    "line_items": [
+      "T-Shirt",
+      "Batteries AA 4pk",
+      "Side Salad",
+      "Ibuprofen 200mg"
+    ]
+  },
+  "en_11_photo.jpg": {
+    "merchant": "NORTHSIDE PHARMACY",
+    "date": "Feb 24, 2026",
+    "total": "$18.49",
+    "tax": null,
+    "line_items": [
+      "Sparkling Water",
+      "Batteries AA 4pk",
+      "Croissant",
+      "Side Salad"
+    ]
+  },
+  "en_12_clean.png": {
+    "merchant": "NORTHSIDE PHARMACY",
+    "date": "May 09, 2026",
+    "total": "$36.17",
+    "tax": "$2.68",
+    "line_items": [
+      "Croissant",
+      "Sparkling Water",
+      "Side Salad",
+      "Fish & Chips",
+      "Ibuprofen 200mg"
+    ]
+  },
+  "en_13_clean.png": {
+    "merchant": "HARBOR FISH & CHIPS",
+    "date": "Feb 22, 2026",
+    "total": "$55.48",
+    "tax": null,
+    "line_items": [
+      "USB-C Cable",
+      "T-Shirt",
+      "Fish & Chips",
+      "Notebook A5",
+      "Sparkling Water"
+    ]
+  },
+  "en_14_lowres.jpg": {
+    "merchant": "MAPLE STREET MARKET",
+    "date": "Jan 05, 2026",
+    "total": "$13.24",
+    "tax": null,
+    "line_items": [
+      "Side Salad",
+      "Batteries AA 4pk"
+    ]
+  },
+  "en_15_photo.jpg": {
+    "merchant": "NORTHSIDE PHARMACY",
+    "date": "Jun 22, 2026",
+    "total": "$52.36",
+    "tax": "$3.88",
+    "line_items": [
+      "USB-C Cable",
+      "Batteries AA 4pk",
+      "T-Shirt",
+      "Bagel",
+      "Sparkling Water",
+      "Orange Juice"
+    ]
+  },
+  "en_16_clean.png": {
+    "merchant": "NORTHSIDE PHARMACY",
+    "date": "Feb 03, 2026",
+    "total": "$58.84",
+    "tax": "$4.36",
+    "line_items": [
+      "Fish & Chips",
+      "Bagel",
+      "T-Shirt",
+      "Batteries AA 4pk",
+      "Croissant",
+      "Notebook A5"
+    ]
+  },
+  "en_17_clean.png": {
+    "merchant": "MAPLE STREET MARKET",
+    "date": "May 04, 2026",
+    "total": "$41.74",
+    "tax": null,
+    "line_items": [
+      "Sparkling Water",
+      "Croissant",
+      "USB-C Cable",
+      "Latte",
+      "T-Shirt"
+    ]
+  },
+  "en_18_lowres.jpg": {
+    "merchant": "QUICKFUEL STATION",
+    "date": "May 12, 2026",
+    "total": "$47.77",
+    "tax": "$3.54",
+    "line_items": [
+      "Latte",
+      "Croissant",
+      "Notebook A5",
+      "Fish & Chips",
+      "Sparkling Water",
+      "USB-C Cable"
+    ]
+  },
+  "en_19_photo.jpg": {
+    "merchant": "NORTHSIDE PHARMACY",
+    "date": "Apr 16, 2026",
+    "total": "$9.18",
+    "tax": "$0.68",
+    "line_items": [
+      "Croissant",
+      "Side Salad"
+    ]
+  },
+  "jp_00_clean.png": {
+    "merchant": "セブン-イレブン 秋葉原駅前店",
+    "date": "2026年12月08日",
+    "total": "¥220",
+    "tax": "¥20",
+    "line_items": [
+      "ミネラルウォーター",
+      "ボールペン"
+    ]
+  },
+  "jp_01_clean.png": {
+    "merchant": "セブン-イレブン 秋葉原駅前店",
+    "date": "2026年12月09日",
+    "total": "¥1,848",
+    "tax": "¥136",
+    "line_items": [
+      "おにぎり 鮭",
+      "カフェラテ",
+      "唐揚げ弁当",
+      "ボールペン",
+      "サンドイッチ ハム",
+      "チョコレート"
+    ]
+  },
+  "jp_02_lowres.jpg": {
+    "merchant": "ローソン 新宿三丁目店",
+    "date": "2026年12月09日",
+    "total": "¥1,368",
+    "tax": "¥101",
+    "line_items": [
+      "唐揚げ弁当",
+      "ボールペン",
+      "サンドイッチ ハム",
+      "ヘアゴム"
+    ]
+  },
+  "jp_03_photo.jpg": {
+    "merchant": "ドン・キホーテ 池袋東口店",
+    "date": "2026年12月12日",
+    "total": "¥990",
+    "tax": "¥90",
+    "line_items": [
+      "チョコレート",
+      "カフェラテ",
+      "ヘアゴム"
+    ]
+  },
+  "jp_04_clean.png": {
+    "merchant": "ユニクロ 銀座店",
+    "date": "2026年12月05日",
+    "total": "¥1,020",
+    "tax": "¥92",
+    "line_items": [
+      "ミネラルウォーター",
+      "おにぎり 鮭",
+      "ヘアゴム",
+      "牛めし 並"
+    ]
+  },
+  "jp_05_clean.png": {
+    "merchant": "ドン・キホーテ 池袋東口店",
+    "date": "2026年12月04日",
+    "total": "¥1,170",
+    "tax": "¥86",
+    "line_items": [
+      "ミネラルウォーター",
+      "ボールペン",
+      "ヘアゴム",
+      "緑茶 500ml",
+      "カフェラテ"
+    ]
+  },
+  "jp_06_lowres.jpg": {
+    "merchant": "ドン・キホーテ 池袋東口店",
+    "date": "2026年12月08日",
+    "total": "¥708",
+    "tax": "¥52",
+    "line_items": [
+      "のど飴",
+      "チョコレート",
+      "ヘアゴム"
+    ]
+  },
+  "jp_07_photo.jpg": {
+    "merchant": "ドン・キホーテ 池袋東口店",
+    "date": "2026年12月12日",
+    "total": "¥470",
+    "tax": "¥42",
+    "line_items": [
+      "ヘアゴム",
+      "緑茶 500ml"
+    ]
+  },
+  "jp_08_clean.png": {
+    "merchant": "セブン-イレブン 秋葉原駅前店",
+    "date": "2026年12月12日",
+    "total": "¥1,176",
+    "tax": "¥106",
+    "line_items": [
+      "ヘアゴム",
+      "ボールペン",
+      "緑茶 500ml",
+      "ティッシュ 5箱",
+      "のど飴"
+    ]
+  },
+  "jp_09_clean.png": {
+    "merchant": "セブン-イレブン 秋葉原駅前店",
+    "date": "2026年12月11日",
+    "total": "¥590",
+    "tax": "¥53",
+    "line_items": [
+      "サンドイッチ ハム",
+      "おにぎり 鮭",
+      "ミネラルウォーター"
+    ]
+  },
+  "jp_10_lowres.jpg": {
+    "merchant": "ユニクロ 銀座店",
+    "date": "2026年12月01日",
+    "total": "¥1,368",
+    "tax": "¥101",
+    "line_items": [
+      "サンドイッチ ハム",
+      "唐揚げ弁当",
+      "ヘアゴム",
+      "ミネラルウォーター"
+    ]
+  },
+  "jp_11_photo.jpg": {
+    "merchant": "ローソン 新宿三丁目店",
+    "date": "2026年12月04日",
+    "total": "¥2,066",
+    "tax": "¥187",
+    "line_items": [
+      "ミネラルウォーター",
+      "サンドイッチ ハム",
+      "ティッシュ 5箱",
+      "カフェラテ",
+      "唐揚げ弁当",
+      "おにぎり 鮭"
+    ]
+  },
+  "jp_12_clean.png": {
+    "merchant": "ドン・キホーテ 池袋東口店",
+    "date": "2026年12月08日",
+    "total": "¥1,476",
+    "tax": "¥134",
+    "line_items": [
+      "唐揚げ弁当",
+      "ティッシュ 5箱",
+      "サンドイッチ ハム",
+      "おにぎり 鮭"
+    ]
+  },
+  "jp_13_clean.png": {
+    "merchant": "マツモトキヨシ 上野店",
+    "date": "2026年12月03日",
+    "total": "¥1,916",
+    "tax": "¥174",
+    "line_items": [
+      "サンドイッチ ハム",
+      "唐揚げ弁当",
+      "ミネラルウォーター",
+      "ヘアゴム",
+      "おにぎり 鮭",
+      "ティッシュ 5箱"
+    ]
+  },
+  "jp_14_lowres.jpg": {
+    "merchant": "セブン-イレブン 秋葉原駅前店",
+    "date": "2026年12月09日",
+    "total": "¥708",
+    "tax": "¥52",
+    "line_items": [
+      "サンドイッチ ハム",
+      "のど飴",
+      "チョコレート"
+    ]
+  },
+  "jp_15_photo.jpg": {
+    "merchant": "ユニクロ 銀座店",
+    "date": "2026年12月04日",
+    "total": "¥748",
+    "tax": "¥55",
+    "line_items": [
+      "唐揚げ弁当",
+      "おにぎり 鮭"
+    ]
+  },
+  "jp_16_clean.png": {
+    "merchant": "ユニクロ 銀座店",
+    "date": "2026年12月08日",
+    "total": "¥1,676",
+    "tax": "¥152",
+    "line_items": [
+      "おにぎり 鮭",
+      "緑茶 500ml",
+      "のど飴",
+      "ボールペン",
+      "カフェラテ",
+      "唐揚げ弁当"
+    ]
+  },
+  "jp_17_clean.png": {
+    "merchant": "ユニクロ 銀座店",
+    "date": "2026年12月03日",
+    "total": "¥2,346",
+    "tax": "¥213",
+    "line_items": [
+      "カフェラテ",
+      "唐揚げ弁当",
+      "牛めし 並",
+      "ヘアゴム",
+      "ミネラルウォーター",
+      "ティッシュ 5箱"
+    ]
+  },
+  "jp_18_lowres.jpg": {
+    "merchant": "マツモトキヨシ 上野店",
+    "date": "2026年12月11日",
+    "total": "¥1,458",
+    "tax": "¥108",
+    "line_items": [
+      "ボールペン",
+      "緑茶 500ml",
+      "カフェラテ",
+      "ティッシュ 5箱",
+      "ヘアゴム"
+    ]
+  },
+  "jp_19_photo.jpg": {
+    "merchant": "ローソン 新宿三丁目店",
+    "date": "2026年12月05日",
+    "total": "¥550",
+    "tax": "¥40",
+    "line_items": [
+      "ミネラルウォーター",
+      "ヘアゴム",
+      "ボールペン"
+    ]
+  }
+}
