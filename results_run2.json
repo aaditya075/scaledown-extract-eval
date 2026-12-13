@@ -1,0 +1,6795 @@
+[
+  {
+    "file": "en_00_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "QUICKFUEL STATION",
+        "confidence": 0.995,
+        "candidates": [
+          [
+            "QUICKFUEL STATION",
+            0.995
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Jan 12, 2026",
+        "confidence": 0.988,
+        "candidates": [
+          [
+            "Jan 12, 2026",
+            0.988
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$38.00",
+        "confidence": 0.964,
+        "candidates": [
+          [
+            "$38.00",
+            0.964
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Fish & Chips",
+          "T-Shirt",
+          "Latte"
+        ],
+        "confidences": [
+          0.999,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9996666666666667,
+        "candidates": [
+          [
+            "Fish & Chips",
+            0.999
+          ],
+          [
+            "T-Shirt",
+            1.0
+          ],
+          [
+            "Latte",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 552,
+      "cost": 2.76e-05
+    },
+    "truncated": false,
+    "latency": 25.269207239151,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "QUICKFUEL STATION",
+        "type": "merchant",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Jan 12, 2026",
+        "type": "date",
+        "confidence": 0.988,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$38.00",
+        "type": "total",
+        "confidence": 0.964,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Latte",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 4,
+        "end": 9,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_01_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "URBAN THREADS",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "URBAN THREADS",
+            0.992
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Apr 03, 2026",
+        "confidence": 0.983,
+        "candidates": [
+          [
+            "Apr 03, 2026",
+            0.983
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$10.74",
+        "confidence": 0.962,
+        "candidates": [
+          [
+            "$10.74",
+            0.962
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$0.00",
+        "confidence": 0.272,
+        "candidates": [
+          [
+            "$0.00",
+            0.272
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Orange Juice",
+          "Notebook A5"
+        ],
+        "confidences": [
+          0.999,
+          1.0
+        ],
+        "confidence": 0.9995,
+        "candidates": [
+          [
+            "Orange Juice",
+            0.999
+          ],
+          [
+            "Notebook A5",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 536,
+      "cost": 2.68e-05
+    },
+    "truncated": false,
+    "latency": 15.8423011302948,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "URBAN THREADS",
+        "type": "merchant",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Apr 03, 2026",
+        "type": "date",
+        "confidence": 0.983,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$10.74",
+        "type": "total",
+        "confidence": 0.962,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$0.00",
+        "type": "tax",
+        "confidence": 0.272,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Orange Juice",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Notebook A5",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_02_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "MAPLE STREET MARKET",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "MAPLE STREET MARKET",
+            0.998
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Jan 08, 2026",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "Jan 08, 2026",
+            0.997
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$18.25",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "$18.25",
+            0.997
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Orange Juice",
+          "Fish & Chips"
+        ],
+        "confidences": [
+          0.999,
+          1.0
+        ],
+        "confidence": 0.9995,
+        "candidates": [
+          [
+            "Orange Juice",
+            0.999
+          ],
+          [
+            "Fish & Chips",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 536,
+      "cost": 2.68e-05
+    },
+    "truncated": false,
+    "latency": 24.389335870742798,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "MAPLE STREET MARKET",
+        "type": "merchant",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Jan 08, 2026",
+        "type": "date",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$18.25",
+        "type": "total",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Orange Juice",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_03_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "HARBOR FISH & CHIPS",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "HARBOR FISH & CHIPS",
+            0.998
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Mar 14, 2026",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "Mar 14, 2026",
+            0.992
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$51.99",
+        "confidence": 0.822,
+        "candidates": [
+          [
+            "$51.99",
+            0.822
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$0.01",
+        "confidence": 0.452,
+        "candidates": [
+          [
+            "$0.01",
+            0.452
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Latte",
+          "Batteries AA 4pk",
+          "T-Shirt",
+          "Fish & Chips",
+          "Bagel",
+          "Croissant"
+        ],
+        "confidences": [
+          0.999,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9998333333333332,
+        "candidates": [
+          [
+            "Latte",
+            0.999
+          ],
+          [
+            "Batteries AA 4pk",
+            1.0
+          ],
+          [
+            "T-Shirt",
+            1.0
+          ],
+          [
+            "Fish & Chips",
+            1.0
+          ],
+          [
+            "Bagel",
+            1.0
+          ],
+          [
+            "Croissant",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 776,
+      "cost": 3.88e-05
+    },
+    "truncated": false,
+    "latency": 14.610713958740234,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "HARBOR FISH & CHIPS",
+        "type": "merchant",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Mar 14, 2026",
+        "type": "date",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$51.99",
+        "type": "total",
+        "confidence": 0.822,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$0.01",
+        "type": "tax",
+        "confidence": 0.452,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Latte",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 4,
+        "end": 9,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Bagel",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_04_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "BLUE DOOR CAFE",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "BLUE DOOR CAFE",
+            0.993
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Jan 19, 2026",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "Jan 19, 2026",
+            0.992
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$32.47",
+        "confidence": 0.881,
+        "candidates": [
+          [
+            "$32.47",
+            0.881
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Ibuprofen 200mg",
+          "Orange Juice",
+          "Sparkling Water",
+          "Croissant",
+          "Notebook A5",
+          "Batteries AA 4pk"
+        ],
+        "confidences": [
+          0.998,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9996666666666667,
+        "candidates": [
+          [
+            "Ibuprofen 200mg",
+            0.998
+          ],
+          [
+            "Orange Juice",
+            1.0
+          ],
+          [
+            "Sparkling Water",
+            1.0
+          ],
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "Notebook A5",
+            1.0
+          ],
+          [
+            "Batteries AA 4pk",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 616,
+      "cost": 3.08e-05
+    },
+    "truncated": false,
+    "latency": 11.534080505371094,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "BLUE DOOR CAFE",
+        "type": "merchant",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Jan 19, 2026",
+        "type": "date",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$32.47",
+        "type": "total",
+        "confidence": 0.881,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Ibuprofen 200mg",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Orange Juice",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Notebook A5",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_05_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "BLUE DOOR CAFE",
+        "confidence": 0.994,
+        "candidates": [
+          [
+            "BLUE DOOR CAFE",
+            0.994
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Mar 10, 2026",
+        "confidence": 0.977,
+        "candidates": [
+          [
+            "Mar 10, 2026",
+            0.977
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$49.93",
+        "confidence": 0.91,
+        "candidates": [
+          [
+            "$49.93",
+            0.91
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$3.70",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "$3.70",
+            0.993
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Notebook A5",
+          "Side Salad",
+          "Orange Juice",
+          "Fish & Chips",
+          "USB-C Cable",
+          "Bagel"
+        ],
+        "confidences": [
+          0.994,
+          0.99,
+          1.0,
+          0.999,
+          0.998,
+          1.0
+        ],
+        "confidence": 0.9968333333333333,
+        "candidates": [
+          [
+            "Notebook A5",
+            0.994
+          ],
+          [
+            "Side Salad",
+            0.99
+          ],
+          [
+            "Orange Juice",
+            1.0
+          ],
+          [
+            "Fish & Chips",
+            0.999
+          ],
+          [
+            "USB-C Cable",
+            0.998
+          ],
+          [
+            "Bagel",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 632,
+      "cost": 3.16e-05
+    },
+    "truncated": false,
+    "latency": 21.93817400932312,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "BLUE DOOR CAFE",
+        "type": "merchant",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Mar 10, 2026",
+        "type": "date",
+        "confidence": 0.977,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$49.93",
+        "type": "total",
+        "confidence": 0.91,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$3.70",
+        "type": "tax",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Notebook A5",
+        "type": "line_items",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Side Salad",
+        "type": "line_items",
+        "confidence": 0.99,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Orange Juice",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "USB-C Cable",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Bagel",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_06_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "MAPLE STREET MARKET",
+        "confidence": 0.99,
+        "candidates": [
+          [
+            "MAPLE STREET MARKET",
+            0.99
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Apr 11, 2026",
+        "confidence": 0.98,
+        "candidates": [
+          [
+            "Apr 11, 2026",
+            0.98
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$14.03",
+        "confidence": 0.806,
+        "candidates": [
+          [
+            "$14.03",
+            0.806
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$1.04",
+        "confidence": 0.988,
+        "candidates": [
+          [
+            "$1.04",
+            0.988
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Bagel",
+          "Notebook A5",
+          "Croissant"
+        ],
+        "confidences": [
+          0.999,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9996666666666667,
+        "candidates": [
+          [
+            "Bagel",
+            0.999
+          ],
+          [
+            "Notebook A5",
+            1.0
+          ],
+          [
+            "Croissant",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 584,
+      "cost": 2.92e-05
+    },
+    "truncated": false,
+    "latency": 6.8610923290252686,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "MAPLE STREET MARKET",
+        "type": "merchant",
+        "confidence": 0.99,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Apr 11, 2026",
+        "type": "date",
+        "confidence": 0.98,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$14.03",
+        "type": "total",
+        "confidence": 0.806,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$1.04",
+        "type": "tax",
+        "confidence": 0.988,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Bagel",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Notebook A5",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_07_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "HARBOR FISH & CHIPS",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "HARBOR FISH & CHIPS",
+            0.992
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Feb 16, 2026",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "Feb 16, 2026",
+            0.993
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$53.23",
+        "confidence": 0.905,
+        "candidates": [
+          [
+            "$53.23",
+            0.905
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "0.00",
+        "confidence": 0.458,
+        "candidates": [
+          [
+            "0.00",
+            0.458
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Ibuprofen 200mg",
+          "Batteries AA 4pk",
+          "Croissant",
+          "T-Shirt",
+          "Fish & Chips"
+        ],
+        "confidences": [
+          0.996,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9992000000000001,
+        "candidates": [
+          [
+            "Ibuprofen 200mg",
+            0.996
+          ],
+          [
+            "Batteries AA 4pk",
+            1.0
+          ],
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "T-Shirt",
+            1.0
+          ],
+          [
+            "Fish & Chips",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 714,
+      "cost": 3.57e-05
+    },
+    "truncated": false,
+    "latency": 23.117868423461914,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "HARBOR FISH & CHIPS",
+        "type": "merchant",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Feb 16, 2026",
+        "type": "date",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$53.23",
+        "type": "total",
+        "confidence": 0.905,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "0.00",
+        "type": "tax",
+        "confidence": 0.458,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Ibuprofen 200mg",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_08_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "HARBOR FISH & CHIPS",
+        "confidence": 0.99,
+        "candidates": [
+          [
+            "HARBOR FISH & CHIPS",
+            0.99
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Mar 23, 2026",
+        "confidence": 0.975,
+        "candidates": [
+          [
+            "Mar 23, 2026",
+            0.975
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$12.68",
+        "confidence": 0.707,
+        "candidates": [
+          [
+            "$12.68",
+            0.707
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$0.94",
+        "confidence": 0.978,
+        "candidates": [
+          [
+            "$0.94",
+            0.978
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Orange Juice",
+          "Batteries AA 4pk"
+        ],
+        "confidences": [
+          0.998,
+          0.999
+        ],
+        "confidence": 0.9984999999999999,
+        "candidates": [
+          [
+            "Orange Juice",
+            0.998
+          ],
+          [
+            "Batteries AA 4pk",
+            0.999
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 552,
+      "cost": 2.76e-05
+    },
+    "truncated": false,
+    "latency": 26.017969846725464,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "HARBOR FISH & CHIPS",
+        "type": "merchant",
+        "confidence": 0.99,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Mar 23, 2026",
+        "type": "date",
+        "confidence": 0.975,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$12.68",
+        "type": "total",
+        "confidence": 0.707,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$0.94",
+        "type": "tax",
+        "confidence": 0.978,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Orange Juice",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_09_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "QUICKFUEL STATION",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "QUICKFUEL STATION",
+            0.993
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Jan 02, 2026",
+        "confidence": 0.996,
+        "candidates": [
+          [
+            "Jan 02, 2026",
+            0.996
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$26.99",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "$26.99",
+            0.992
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$2.00",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "$2.00",
+            0.997
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Side Salad",
+          "Batteries AA 4pk",
+          "Bagel",
+          "Croissant",
+          "Orange Juice",
+          "Sparkling Water"
+        ],
+        "confidences": [
+          0.993,
+          0.999,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9986666666666667,
+        "candidates": [
+          [
+            "Side Salad",
+            0.993
+          ],
+          [
+            "Batteries AA 4pk",
+            0.999
+          ],
+          [
+            "Bagel",
+            1.0
+          ],
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "Orange Juice",
+            1.0
+          ],
+          [
+            "Sparkling Water",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 632,
+      "cost": 3.16e-05
+    },
+    "truncated": false,
+    "latency": 27.039056539535522,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "QUICKFUEL STATION",
+        "type": "merchant",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Jan 02, 2026",
+        "type": "date",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$26.99",
+        "type": "total",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$2.00",
+        "type": "tax",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Side Salad",
+        "type": "line_items",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Bagel",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Orange Juice",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_10_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "HARBOR FISH & CHIPS",
+        "confidence": 0.999,
+        "candidates": [
+          [
+            "HARBOR FISH & CHIPS",
+            0.999
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Mar 01, 2026",
+        "confidence": 0.99,
+        "candidates": [
+          [
+            "Mar 01, 2026",
+            0.99
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$43.99",
+        "confidence": 0.954,
+        "candidates": [
+          [
+            "$43.99",
+            0.954
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$3.26",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "$3.26",
+            0.998
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "T-Shirt",
+          "Batteries AA 4pk",
+          "Side Salad",
+          "Ibuprofen 200mg"
+        ],
+        "confidences": [
+          0.998,
+          0.999,
+          0.999,
+          0.996
+        ],
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "T-Shirt",
+            0.998
+          ],
+          [
+            "Batteries AA 4pk",
+            0.999
+          ],
+          [
+            "Side Salad",
+            0.999
+          ],
+          [
+            "Ibuprofen 200mg",
+            0.996
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 600,
+      "cost": 3e-05
+    },
+    "truncated": false,
+    "latency": 14.590784549713135,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "HARBOR FISH & CHIPS",
+        "type": "merchant",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Mar 01, 2026",
+        "type": "date",
+        "confidence": 0.99,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$43.99",
+        "type": "total",
+        "confidence": 0.954,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$3.26",
+        "type": "tax",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Side Salad",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Ibuprofen 200mg",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_11_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "NORTHSIDE PHARMACY",
+        "confidence": 0.995,
+        "candidates": [
+          [
+            "NORTHSIDE PHARMACY",
+            0.995
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Feb 24, 2026",
+        "confidence": 0.975,
+        "candidates": [
+          [
+            "Feb 24, 2026",
+            0.975
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$18.49",
+        "confidence": 0.878,
+        "candidates": [
+          [
+            "$18.49",
+            0.878
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Sparkling Water",
+          "Batteries AA 4pk",
+          "Croissant",
+          "Side Salad"
+        ],
+        "confidences": [
+          1.0,
+          0.999,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.99975,
+        "candidates": [
+          [
+            "Sparkling Water",
+            1.0
+          ],
+          [
+            "Batteries AA 4pk",
+            0.999
+          ],
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "Side Salad",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 716,
+      "cost": 3.58e-05
+    },
+    "truncated": false,
+    "latency": 11.962689638137817,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "NORTHSIDE PHARMACY",
+        "type": "merchant",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Feb 24, 2026",
+        "type": "date",
+        "confidence": 0.975,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$18.49",
+        "type": "total",
+        "confidence": 0.878,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Side Salad",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_12_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "NORTHSIDE PHARMACY",
+        "confidence": 0.986,
+        "candidates": [
+          [
+            "NORTHSIDE PHARMACY",
+            0.986
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "May 09, 2026",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "May 09, 2026",
+            0.992
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$36.17",
+        "confidence": 0.987,
+        "candidates": [
+          [
+            "$36.17",
+            0.987
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$2.68",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "$2.68",
+            0.997
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Croissant",
+          "Sparkling Water",
+          "Side Salad",
+          "Fish & Chips",
+          "Ibuprofen 200mg"
+        ],
+        "confidences": [
+          0.999,
+          1.0,
+          0.999,
+          0.998,
+          0.998
+        ],
+        "confidence": 0.9987999999999999,
+        "candidates": [
+          [
+            "Croissant",
+            0.999
+          ],
+          [
+            "Sparkling Water",
+            1.0
+          ],
+          [
+            "Side Salad",
+            0.999
+          ],
+          [
+            "Fish & Chips",
+            0.998
+          ],
+          [
+            "Ibuprofen 200mg",
+            0.998
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 616,
+      "cost": 3.08e-05
+    },
+    "truncated": false,
+    "latency": 8.650789737701416,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "NORTHSIDE PHARMACY",
+        "type": "merchant",
+        "confidence": 0.986,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "May 09, 2026",
+        "type": "date",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$36.17",
+        "type": "total",
+        "confidence": 0.987,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$2.68",
+        "type": "tax",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Side Salad",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Ibuprofen 200mg",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_13_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "HARBOR FISH & CHIPS",
+        "confidence": 0.994,
+        "candidates": [
+          [
+            "HARBOR FISH & CHIPS",
+            0.994
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Feb 22, 2026",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "Feb 22, 2026",
+            0.992
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$55.48",
+        "confidence": 0.979,
+        "candidates": [
+          [
+            "$55.48",
+            0.979
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "USB-C Cable",
+          "T-Shirt",
+          "Fish & Chips",
+          "Notebook A5",
+          "Sparkling Water"
+        ],
+        "confidences": [
+          0.998,
+          0.999,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9994,
+        "candidates": [
+          [
+            "USB-C Cable",
+            0.998
+          ],
+          [
+            "T-Shirt",
+            0.999
+          ],
+          [
+            "Fish & Chips",
+            1.0
+          ],
+          [
+            "Notebook A5",
+            1.0
+          ],
+          [
+            "Sparkling Water",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 600,
+      "cost": 3e-05
+    },
+    "truncated": false,
+    "latency": 35.919109582901,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "HARBOR FISH & CHIPS",
+        "type": "merchant",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Feb 22, 2026",
+        "type": "date",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$55.48",
+        "type": "total",
+        "confidence": 0.979,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "USB-C Cable",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Notebook A5",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_14_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "MAPLE STREET MARKET",
+        "confidence": 0.989,
+        "candidates": [
+          [
+            "MAPLE STREET MARKET",
+            0.989
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Jan 05, 2026",
+        "confidence": 0.981,
+        "candidates": [
+          [
+            "Jan 05, 2026",
+            0.981
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$13.24",
+        "confidence": 0.845,
+        "candidates": [
+          [
+            "$13.24",
+            0.845
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "null",
+        "confidence": 0.515,
+        "candidates": [
+          [
+            "null",
+            0.515
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Side Salad",
+          "Batteries AA 4pk"
+        ],
+        "confidences": [
+          0.994,
+          0.999
+        ],
+        "confidence": 0.9964999999999999,
+        "candidates": [
+          [
+            "Side Salad",
+            0.994
+          ],
+          [
+            "Batteries AA 4pk",
+            0.999
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": "null",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "null",
+            0.998
+          ]
+        ]
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": "null",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "null",
+            0.998
+          ]
+        ]
+      }
+    },
+    "usage": {
+      "input_tokens": 536,
+      "cost": 2.68e-05
+    },
+    "truncated": false,
+    "latency": 4.7152509689331055,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "MAPLE STREET MARKET",
+        "type": "merchant",
+        "confidence": 0.989,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Jan 05, 2026",
+        "type": "date",
+        "confidence": 0.981,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$13.24",
+        "type": "total",
+        "confidence": 0.845,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "null",
+        "type": "tax",
+        "confidence": 0.515,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Side Salad",
+        "type": "line_items",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "null",
+        "type": "passport_number",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "null",
+        "type": "customer_signature",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_15_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "NORTHSIDE PHARMACY",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "NORTHSIDE PHARMACY",
+            0.997
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Jun 22, 2026",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "Jun 22, 2026",
+            0.993
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$52.36",
+        "confidence": 0.982,
+        "candidates": [
+          [
+            "$52.36",
+            0.982
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$3.88",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "$3.88",
+            0.993
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "USB-C Cable",
+          "Batteries AA 4pk",
+          "T-Shirt",
+          "Bagel",
+          "Sparkling Water",
+          "Orange Juice"
+        ],
+        "confidences": [
+          0.999,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9998333333333332,
+        "candidates": [
+          [
+            "USB-C Cable",
+            0.999
+          ],
+          [
+            "Batteries AA 4pk",
+            1.0
+          ],
+          [
+            "T-Shirt",
+            1.0
+          ],
+          [
+            "Bagel",
+            1.0
+          ],
+          [
+            "Sparkling Water",
+            1.0
+          ],
+          [
+            "Orange Juice",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 776,
+      "cost": 3.88e-05
+    },
+    "truncated": false,
+    "latency": 6.2678773403167725,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "NORTHSIDE PHARMACY",
+        "type": "merchant",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Jun 22, 2026",
+        "type": "date",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$52.36",
+        "type": "total",
+        "confidence": 0.982,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$3.88",
+        "type": "tax",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "USB-C Cable",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Bagel",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Orange Juice",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_16_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "NORTHSIDE PHARMACY",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "NORTHSIDE PHARMACY",
+            0.993
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Feb 03, 2026",
+        "confidence": 0.995,
+        "candidates": [
+          [
+            "Feb 03, 2026",
+            0.995
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$58.84",
+        "confidence": 0.995,
+        "candidates": [
+          [
+            "$58.84",
+            0.995
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$4.36",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "$4.36",
+            0.997
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Fish & Chips",
+          "Bagel",
+          "T-Shirt",
+          "Batteries AA 4pk",
+          "Croissant",
+          "Notebook A5"
+        ],
+        "confidences": [
+          0.999,
+          1.0,
+          1.0,
+          0.998,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9994999999999999,
+        "candidates": [
+          [
+            "Fish & Chips",
+            0.999
+          ],
+          [
+            "Bagel",
+            1.0
+          ],
+          [
+            "T-Shirt",
+            1.0
+          ],
+          [
+            "Batteries AA 4pk",
+            0.998
+          ],
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "Notebook A5",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 632,
+      "cost": 3.16e-05
+    },
+    "truncated": false,
+    "latency": 14.684526443481445,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "NORTHSIDE PHARMACY",
+        "type": "merchant",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Feb 03, 2026",
+        "type": "date",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$58.84",
+        "type": "total",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$4.36",
+        "type": "tax",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Bagel",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Batteries AA 4pk",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Notebook A5",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_17_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "MAPLE STREET MARKET",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "MAPLE STREET MARKET",
+            0.993
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "May 04, 2026",
+        "confidence": 0.986,
+        "candidates": [
+          [
+            "May 04, 2026",
+            0.986
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$41.74",
+        "confidence": 0.838,
+        "candidates": [
+          [
+            "$41.74",
+            0.838
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "0.00",
+        "confidence": 0.436,
+        "candidates": [
+          [
+            "0.00",
+            0.436
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Sparkling Water",
+          "Croissant",
+          "USB-C Cable",
+          "Latte",
+          "T-Shirt"
+        ],
+        "confidences": [
+          0.999,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9997999999999999,
+        "candidates": [
+          [
+            "Sparkling Water",
+            0.999
+          ],
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "USB-C Cable",
+            1.0
+          ],
+          [
+            "Latte",
+            1.0
+          ],
+          [
+            "T-Shirt",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 600,
+      "cost": 3e-05
+    },
+    "truncated": false,
+    "latency": 6.647419691085815,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "MAPLE STREET MARKET",
+        "type": "merchant",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "May 04, 2026",
+        "type": "date",
+        "confidence": 0.986,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$41.74",
+        "type": "total",
+        "confidence": 0.838,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "0.00",
+        "type": "tax",
+        "confidence": 0.436,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "USB-C Cable",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Latte",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 4,
+        "end": 9,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "T-Shirt",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_18_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "QUICKFUEL STATION",
+        "confidence": 0.99,
+        "candidates": [
+          [
+            "QUICKFUEL STATION",
+            0.99
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "May 12, 2026",
+        "confidence": 0.995,
+        "candidates": [
+          [
+            "May 12, 2026",
+            0.995
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$47.77",
+        "confidence": 0.99,
+        "candidates": [
+          [
+            "$47.77",
+            0.99
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$3.54",
+        "confidence": 0.972,
+        "candidates": [
+          [
+            "$3.54",
+            0.972
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Latte",
+          "Croissant",
+          "Notebook A5",
+          "Fish & Chips",
+          "Sparkling Water",
+          "USB-C Cable"
+        ],
+        "confidences": [
+          1.0,
+          1.0,
+          1.0,
+          0.999,
+          1.0,
+          1.0
+        ],
+        "confidence": 0.9998333333333332,
+        "candidates": [
+          [
+            "Latte",
+            1.0
+          ],
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "Notebook A5",
+            1.0
+          ],
+          [
+            "Fish & Chips",
+            0.999
+          ],
+          [
+            "Sparkling Water",
+            1.0
+          ],
+          [
+            "USB-C Cable",
+            1.0
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 632,
+      "cost": 3.16e-05
+    },
+    "truncated": false,
+    "latency": 18.860134840011597,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "QUICKFUEL STATION",
+        "type": "merchant",
+        "confidence": 0.99,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "May 12, 2026",
+        "type": "date",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$47.77",
+        "type": "total",
+        "confidence": 0.99,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$3.54",
+        "type": "tax",
+        "confidence": 0.972,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Latte",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 4,
+        "end": 9,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Notebook A5",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Fish & Chips",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Sparkling Water",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "USB-C Cable",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "en_19_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "NORTHSIDE PHARMACY",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "NORTHSIDE PHARMACY",
+            0.998
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "Apr 16, 2026",
+        "confidence": 0.991,
+        "candidates": [
+          [
+            "Apr 16, 2026",
+            0.991
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "$9.18",
+        "confidence": 0.916,
+        "candidates": [
+          [
+            "$9.18",
+            0.916
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "$0.68",
+        "confidence": 0.98,
+        "candidates": [
+          [
+            "$0.68",
+            0.98
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "Croissant",
+          "Side Salad"
+        ],
+        "confidences": [
+          1.0,
+          0.998
+        ],
+        "confidence": 0.999,
+        "candidates": [
+          [
+            "Croissant",
+            1.0
+          ],
+          [
+            "Side Salad",
+            0.998
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 676,
+      "cost": 3.38e-05
+    },
+    "truncated": false,
+    "latency": 12.660255193710327,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "NORTHSIDE PHARMACY",
+        "type": "merchant",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Apr 16, 2026",
+        "type": "date",
+        "confidence": 0.991,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$9.18",
+        "type": "total",
+        "confidence": 0.916,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "$0.68",
+        "type": "tax",
+        "confidence": 0.98,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Croissant",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "Side Salad",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_00_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "セブン-イレブン 秋葉原駅前店",
+        "confidence": 0.979,
+        "candidates": [
+          [
+            "セブン-イレブン 秋葉原駅前店",
+            0.979
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月08日 21:44",
+        "confidence": 0.995,
+        "candidates": [
+          [
+            "2026年12月08日 21:44",
+            0.995
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥220",
+        "confidence": 0.805,
+        "candidates": [
+          [
+            "¥220",
+            0.805
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥20",
+        "confidence": 0.995,
+        "candidates": [
+          [
+            "¥20",
+            0.995
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ミネラルウォーター",
+          "ボールペン"
+        ],
+        "confidences": [
+          0.673,
+          0.999
+        ],
+        "confidence": 0.8360000000000001,
+        "candidates": [
+          [
+            "ミネラルウォーター",
+            0.673
+          ],
+          [
+            "ボールペン",
+            0.999
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 520,
+      "cost": 2.6e-05
+    },
+    "truncated": false,
+    "latency": 13.310548305511475,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "セブン-イレブン 秋葉原駅前店",
+        "type": "merchant",
+        "confidence": 0.979,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月08日 21:44",
+        "type": "date",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥220",
+        "type": "total",
+        "confidence": 0.805,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥20",
+        "type": "tax",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.673,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_01_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "セブン-イレブン 秋葉原駅前店",
+        "confidence": 0.799,
+        "candidates": [
+          [
+            "セブン-イレブン 秋葉原駅前店",
+            0.799
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月09日 12:41",
+        "confidence": 0.782,
+        "candidates": [
+          [
+            "2026年12月09日 12:41",
+            0.782
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,848",
+        "confidence": 0.915,
+        "candidates": [
+          [
+            "¥1,848",
+            0.915
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥136",
+        "confidence": 0.99,
+        "candidates": [
+          [
+            "¥136",
+            0.99
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "おにぎり 鮭",
+          "カフェラテ",
+          "唐揚げ弁当",
+          "ボールペン",
+          "サンドイッチ ハム",
+          "チョコレート"
+        ],
+        "confidences": [
+          0.987,
+          0.995,
+          0.999,
+          0.999,
+          0.996,
+          0.998
+        ],
+        "confidence": 0.9956666666666667,
+        "candidates": [
+          [
+            "おにぎり 鮭",
+            0.987
+          ],
+          [
+            "カフェラテ",
+            0.995
+          ],
+          [
+            "唐揚げ弁当",
+            0.999
+          ],
+          [
+            "ボールペン",
+            0.999
+          ],
+          [
+            "サンドイッチ ハム",
+            0.996
+          ],
+          [
+            "チョコレート",
+            0.998
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 600,
+      "cost": 3e-05
+    },
+    "truncated": false,
+    "latency": 10.897162675857544,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "セブン-イレブン 秋葉原駅前店",
+        "type": "merchant",
+        "confidence": 0.799,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月09日 12:41",
+        "type": "date",
+        "confidence": 0.782,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,848",
+        "type": "total",
+        "confidence": 0.915,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥136",
+        "type": "tax",
+        "confidence": 0.99,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.987,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "カフェラテ",
+        "type": "line_items",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "チョコレート",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_02_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ローソン 新宿三丁目店",
+        "confidence": 0.498,
+        "candidates": [
+          [
+            "ローソン 新宿三丁目店",
+            0.498
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月09日",
+        "confidence": 0.972,
+        "candidates": [
+          [
+            "2026年12月09日",
+            0.972
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,368",
+        "confidence": 0.672,
+        "candidates": [
+          [
+            "¥1,368",
+            0.672
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥101",
+        "confidence": 0.992,
+        "candidates": [
+          [
+            "¥101",
+            0.992
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "唐揚げ弁当",
+          "ボールペン",
+          "サンドイッチ ハム",
+          "ヘアゴム"
+        ],
+        "confidences": [
+          0.998,
+          0.998,
+          0.929,
+          0.999
+        ],
+        "confidence": 0.981,
+        "candidates": [
+          [
+            "唐揚げ弁当",
+            0.998
+          ],
+          [
+            "ボールペン",
+            0.998
+          ],
+          [
+            "サンドイッチ ハム",
+            0.929
+          ],
+          [
+            "ヘアゴム",
+            0.999
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 552,
+      "cost": 2.76e-05
+    },
+    "truncated": false,
+    "latency": 6.3473124504089355,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ローソン 新宿三丁目店",
+        "type": "merchant",
+        "confidence": 0.498,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月09日",
+        "type": "date",
+        "confidence": 0.972,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,368",
+        "type": "total",
+        "confidence": 0.672,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥101",
+        "type": "tax",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.929,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_03_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ドン・キホーテ 池袋東口店",
+        "confidence": 0.824,
+        "candidates": [
+          [
+            "ドン・キホーテ 池袋東口店",
+            0.824
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月12日 20:14",
+        "confidence": 0.75,
+        "candidates": [
+          [
+            "2026年12月12日 20:14",
+            0.75
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥990",
+        "confidence": 0.535,
+        "candidates": [
+          [
+            "¥990",
+            0.535
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥90",
+        "confidence": 0.986,
+        "candidates": [
+          [
+            "¥90",
+            0.986
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "チョコレート",
+          "カフェラテ",
+          "ヘアゴム"
+        ],
+        "confidences": [
+          0.994,
+          0.963,
+          0.998
+        ],
+        "confidence": 0.985,
+        "candidates": [
+          [
+            "チョコレート",
+            0.994
+          ],
+          [
+            "カフェラテ",
+            0.963
+          ],
+          [
+            "ヘアゴム",
+            0.998
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 676,
+      "cost": 3.38e-05
+    },
+    "truncated": false,
+    "latency": 32.2643256187439,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ドン・キホーテ 池袋東口店",
+        "type": "merchant",
+        "confidence": 0.824,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月12日 20:14",
+        "type": "date",
+        "confidence": 0.75,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥990",
+        "type": "total",
+        "confidence": 0.535,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥90",
+        "type": "tax",
+        "confidence": 0.986,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "チョコレート",
+        "type": "line_items",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "カフェラテ",
+        "type": "line_items",
+        "confidence": 0.963,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_04_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ユニクロ 銀座店",
+        "confidence": 0.917,
+        "candidates": [
+          [
+            "ユニクロ 銀座店",
+            0.917
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月05日 11:44",
+        "confidence": 0.767,
+        "candidates": [
+          [
+            "2026年12月05日 11:44",
+            0.767
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,020",
+        "confidence": 0.699,
+        "candidates": [
+          [
+            "¥1,020",
+            0.699
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥92",
+        "confidence": 0.956,
+        "candidates": [
+          [
+            "¥92",
+            0.956
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ミネラルウォーター",
+          "おにぎり 鮭",
+          "ヘアゴム",
+          "牛めし 並"
+        ],
+        "confidences": [
+          0.846,
+          0.991,
+          0.998,
+          0.996
+        ],
+        "confidence": 0.95775,
+        "candidates": [
+          [
+            "ミネラルウォーター",
+            0.846
+          ],
+          [
+            "おにぎり 鮭",
+            0.991
+          ],
+          [
+            "ヘアゴム",
+            0.998
+          ],
+          [
+            "牛めし 並",
+            0.996
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 552,
+      "cost": 2.76e-05
+    },
+    "truncated": false,
+    "latency": 8.210927724838257,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ユニクロ 銀座店",
+        "type": "merchant",
+        "confidence": 0.917,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月05日 11:44",
+        "type": "date",
+        "confidence": 0.767,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,020",
+        "type": "total",
+        "confidence": 0.699,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥92",
+        "type": "tax",
+        "confidence": 0.956,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.846,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.991,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "牛めし 並",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_05_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ドン・キホーテ 池袋東口店",
+        "confidence": 0.878,
+        "candidates": [
+          [
+            "ドン・キホーテ 池袋東口店",
+            0.878
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月04日 15:12",
+        "confidence": 0.951,
+        "candidates": [
+          [
+            "2026年12月04日 15:12",
+            0.951
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,170",
+        "confidence": 0.907,
+        "candidates": [
+          [
+            "¥1,170",
+            0.907
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥86",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "¥86",
+            0.997
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ミネラルウォーター",
+          "ボールペン",
+          "ヘアゴム",
+          "緑茶 500ml",
+          "カフェラテ"
+        ],
+        "confidences": [
+          0.988,
+          0.998,
+          0.994,
+          0.983,
+          0.998
+        ],
+        "confidence": 0.9922000000000001,
+        "candidates": [
+          [
+            "ミネラルウォーター",
+            0.988
+          ],
+          [
+            "ボールペン",
+            0.998
+          ],
+          [
+            "ヘアゴム",
+            0.994
+          ],
+          [
+            "緑茶 500ml",
+            0.983
+          ],
+          [
+            "カフェラテ",
+            0.998
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 584,
+      "cost": 2.92e-05
+    },
+    "truncated": false,
+    "latency": 8.63233232498169,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ドン・キホーテ 池袋東口店",
+        "type": "merchant",
+        "confidence": 0.878,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月04日 15:12",
+        "type": "date",
+        "confidence": 0.951,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,170",
+        "type": "total",
+        "confidence": 0.907,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥86",
+        "type": "tax",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.988,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "緑茶 500ml",
+        "type": "line_items",
+        "confidence": 0.983,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "カフェラテ",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_06_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ドン・キホーテ 池袋東口店",
+        "confidence": 0.933,
+        "candidates": [
+          [
+            "ドン・キホーテ 池袋東口店",
+            0.933
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月08日 22:41",
+        "confidence": 0.968,
+        "candidates": [
+          [
+            "2026年12月08日 22:41",
+            0.968
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥708",
+        "confidence": 0.963,
+        "candidates": [
+          [
+            "¥708",
+            0.963
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥52",
+        "confidence": 0.996,
+        "candidates": [
+          [
+            "¥52",
+            0.996
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "のど飴",
+          "チョコレート",
+          "ヘアゴム"
+        ],
+        "confidences": [
+          0.995,
+          0.995,
+          0.994
+        ],
+        "confidence": 0.9946666666666667,
+        "candidates": [
+          [
+            "のど飴",
+            0.995
+          ],
+          [
+            "チョコレート",
+            0.995
+          ],
+          [
+            "ヘアゴム",
+            0.994
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 536,
+      "cost": 2.68e-05
+    },
+    "truncated": false,
+    "latency": 6.506464004516602,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ドン・キホーテ 池袋東口店",
+        "type": "merchant",
+        "confidence": 0.933,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月08日 22:41",
+        "type": "date",
+        "confidence": 0.968,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥708",
+        "type": "total",
+        "confidence": 0.963,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥52",
+        "type": "tax",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "のど飴",
+        "type": "line_items",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "チョコレート",
+        "type": "line_items",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_07_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ドン・キホーテ 池袋東口店",
+        "confidence": 0.942,
+        "candidates": [
+          [
+            "ドン・キホーテ 池袋東口店",
+            0.942
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月12日 20:12",
+        "confidence": 0.909,
+        "candidates": [
+          [
+            "2026年12月12日 20:12",
+            0.909
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥470",
+        "confidence": 0.91,
+        "candidates": [
+          [
+            "¥470",
+            0.91
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥42",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "¥42",
+            0.998
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ヘアゴム",
+          "緑茶 500ml"
+        ],
+        "confidences": [
+          0.998,
+          0.996
+        ],
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "ヘアゴム",
+            0.998
+          ],
+          [
+            "緑茶 500ml",
+            0.996
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 619,
+      "cost": 3.095e-05
+    },
+    "truncated": false,
+    "latency": 19.057048320770264,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ドン・キホーテ 池袋東口店",
+        "type": "merchant",
+        "confidence": 0.942,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月12日 20:12",
+        "type": "date",
+        "confidence": 0.909,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥470",
+        "type": "total",
+        "confidence": 0.91,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥42",
+        "type": "tax",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "緑茶 500ml",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_08_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "セブン-イレブン 秋葉原駅前店",
+        "confidence": 0.891,
+        "candidates": [
+          [
+            "セブン-イレブン 秋葉原駅前店",
+            0.891
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月12日 09:46",
+        "confidence": 0.928,
+        "candidates": [
+          [
+            "2026年12月12日 09:46",
+            0.928
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,176",
+        "confidence": 0.971,
+        "candidates": [
+          [
+            "¥1,176",
+            0.971
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥106",
+        "confidence": 0.996,
+        "candidates": [
+          [
+            "¥106",
+            0.996
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ヘアゴム",
+          "ボールペン",
+          "緑茶 500ml",
+          "ティッシュ 5箱",
+          "のど飴"
+        ],
+        "confidences": [
+          0.998,
+          1.0,
+          0.98,
+          0.995,
+          0.994
+        ],
+        "confidence": 0.9934,
+        "candidates": [
+          [
+            "ヘアゴム",
+            0.998
+          ],
+          [
+            "ボールペン",
+            1.0
+          ],
+          [
+            "緑茶 500ml",
+            0.98
+          ],
+          [
+            "ティッシュ 5箱",
+            0.995
+          ],
+          [
+            "のど飴",
+            0.994
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 584,
+      "cost": 2.92e-05
+    },
+    "truncated": false,
+    "latency": 8.877173662185669,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "セブン-イレブン 秋葉原駅前店",
+        "type": "merchant",
+        "confidence": 0.891,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月12日 09:46",
+        "type": "date",
+        "confidence": 0.928,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,176",
+        "type": "total",
+        "confidence": 0.971,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥106",
+        "type": "tax",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 1.0,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "緑茶 500ml",
+        "type": "line_items",
+        "confidence": 0.98,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ティッシュ 5箱",
+        "type": "line_items",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "のど飴",
+        "type": "line_items",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_09_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "セブン-イレブン 秋葉原前店",
+        "confidence": 0.913,
+        "candidates": [
+          [
+            "セブン-イレブン 秋葉原前店",
+            0.913
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月11日 10:39",
+        "confidence": 0.791,
+        "candidates": [
+          [
+            "2026年12月11日 10:39",
+            0.791
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥590",
+        "confidence": 0.959,
+        "candidates": [
+          [
+            "¥590",
+            0.959
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥53",
+        "confidence": 0.999,
+        "candidates": [
+          [
+            "¥53",
+            0.999
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "サンドイッチ ハム",
+          "おにぎり 鮭",
+          "ミネラルウォーター"
+        ],
+        "confidences": [
+          0.992,
+          0.983,
+          0.614
+        ],
+        "confidence": 0.863,
+        "candidates": [
+          [
+            "サンドイッチ ハム",
+            0.992
+          ],
+          [
+            "おにぎり 鮭",
+            0.983
+          ],
+          [
+            "ミネラルウォーター",
+            0.614
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 536,
+      "cost": 2.68e-05
+    },
+    "truncated": false,
+    "latency": 12.266961336135864,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "セブン-イレブン 秋葉原前店",
+        "type": "merchant",
+        "confidence": 0.913,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月11日 10:39",
+        "type": "date",
+        "confidence": 0.791,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥590",
+        "type": "total",
+        "confidence": 0.959,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥53",
+        "type": "tax",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.983,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.614,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_10_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ユニクロ 銀座店",
+        "confidence": 0.844,
+        "candidates": [
+          [
+            "ユニクロ 銀座店",
+            0.844
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月01日 20:46",
+        "confidence": 0.74,
+        "candidates": [
+          [
+            "2026年12月01日 20:46",
+            0.74
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,368",
+        "confidence": 0.897,
+        "candidates": [
+          [
+            "¥1,368",
+            0.897
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥101",
+        "confidence": 0.998,
+        "candidates": [
+          [
+            "¥101",
+            0.998
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "サンドイッチ ハム",
+          "唐揚げ弁当",
+          "ヘアゴム",
+          "ミネラルウォーター"
+        ],
+        "confidences": [
+          0.988,
+          0.999,
+          0.999,
+          0.913
+        ],
+        "confidence": 0.97475,
+        "candidates": [
+          [
+            "サンドイッチ ハム",
+            0.988
+          ],
+          [
+            "唐揚げ弁当",
+            0.999
+          ],
+          [
+            "ヘアゴム",
+            0.999
+          ],
+          [
+            "ミネラルウォーター",
+            0.913
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 552,
+      "cost": 2.76e-05
+    },
+    "truncated": false,
+    "latency": 12.78498101234436,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ユニクロ 銀座店",
+        "type": "merchant",
+        "confidence": 0.844,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月01日 20:46",
+        "type": "date",
+        "confidence": 0.74,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,368",
+        "type": "total",
+        "confidence": 0.897,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥101",
+        "type": "tax",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.988,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.913,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_11_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ローソン",
+        "confidence": 0.981,
+        "candidates": [
+          [
+            "ローソン",
+            0.981
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月04日 12:32",
+        "confidence": 0.683,
+        "candidates": [
+          [
+            "2026年12月04日 12:32",
+            0.683
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥2,066",
+        "confidence": 0.852,
+        "candidates": [
+          [
+            "¥2,066",
+            0.852
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥187",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "¥187",
+            0.993
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ミネラルウォーター",
+          "サンドイッチ ハム",
+          "ティッシュ 5箱",
+          "カフェラテ",
+          "唐揚げ弁当",
+          "おにぎり 鮭"
+        ],
+        "confidences": [
+          0.977,
+          0.995,
+          0.992,
+          0.992,
+          0.998,
+          0.989
+        ],
+        "confidence": 0.9904999999999999,
+        "candidates": [
+          [
+            "ミネラルウォーター",
+            0.977
+          ],
+          [
+            "サンドイッチ ハム",
+            0.995
+          ],
+          [
+            "ティッシュ 5箱",
+            0.992
+          ],
+          [
+            "カフェラテ",
+            0.992
+          ],
+          [
+            "唐揚げ弁当",
+            0.998
+          ],
+          [
+            "おにぎり 鮭",
+            0.989
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 736,
+      "cost": 3.680000000000001e-05
+    },
+    "truncated": false,
+    "latency": 14.495288133621216,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ローソン",
+        "type": "merchant",
+        "confidence": 0.981,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月04日 12:32",
+        "type": "date",
+        "confidence": 0.683,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥2,066",
+        "type": "total",
+        "confidence": 0.852,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥187",
+        "type": "tax",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.977,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ティッシュ 5箱",
+        "type": "line_items",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "カフェラテ",
+        "type": "line_items",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.989,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_12_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ドン・キホーテ 池袋東口店",
+        "confidence": 0.958,
+        "candidates": [
+          [
+            "ドン・キホーテ 池袋東口店",
+            0.958
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月08日 18:37",
+        "confidence": 0.986,
+        "candidates": [
+          [
+            "2026年12月08日 18:37",
+            0.986
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,476",
+        "confidence": 0.91,
+        "candidates": [
+          [
+            "¥1,476",
+            0.91
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥134",
+        "confidence": 0.997,
+        "candidates": [
+          [
+            "¥134",
+            0.997
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "唐揚げ弁当",
+          "ティッシュ 5箱",
+          "サンドイッチ ハム",
+          "おにぎり 鮭"
+        ],
+        "confidences": [
+          0.997,
+          0.974,
+          0.997,
+          0.973
+        ],
+        "confidence": 0.98525,
+        "candidates": [
+          [
+            "唐揚げ弁当",
+            0.997
+          ],
+          [
+            "ティッシュ 5箱",
+            0.974
+          ],
+          [
+            "サンドイッチ ハム",
+            0.997
+          ],
+          [
+            "おにぎり 鮭",
+            0.973
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 552,
+      "cost": 2.76e-05
+    },
+    "truncated": false,
+    "latency": 12.953115701675415,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ドン・キホーテ 池袋東口店",
+        "type": "merchant",
+        "confidence": 0.958,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月08日 18:37",
+        "type": "date",
+        "confidence": 0.986,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,476",
+        "type": "total",
+        "confidence": 0.91,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥134",
+        "type": "tax",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ティッシュ 5箱",
+        "type": "line_items",
+        "confidence": 0.974,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.973,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_13_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "マツモトキヨシ上野店",
+        "confidence": 0.736,
+        "candidates": [
+          [
+            "マツモトキヨシ上野店",
+            0.736
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月03日 17:00",
+        "confidence": 0.602,
+        "candidates": [
+          [
+            "2026年12月03日 17:00",
+            0.602
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,916",
+        "confidence": 0.791,
+        "candidates": [
+          [
+            "¥1,916",
+            0.791
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥174",
+        "confidence": 0.979,
+        "candidates": [
+          [
+            "¥174",
+            0.979
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "サンドイッチ ハム",
+          "唐揚げ弁当",
+          "ミネラルウォーター",
+          "ヘアゴム",
+          "おにぎり 鮭",
+          "ティッシュ 5箱"
+        ],
+        "confidences": [
+          0.974,
+          0.999,
+          0.965,
+          0.999,
+          0.986,
+          0.994
+        ],
+        "confidence": 0.9861666666666666,
+        "candidates": [
+          [
+            "サンドイッチ ハム",
+            0.974
+          ],
+          [
+            "唐揚げ弁当",
+            0.999
+          ],
+          [
+            "ミネラルウォーター",
+            0.965
+          ],
+          [
+            "ヘアゴム",
+            0.999
+          ],
+          [
+            "おにぎり 鮭",
+            0.986
+          ],
+          [
+            "ティッシュ 5箱",
+            0.994
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 600,
+      "cost": 3e-05
+    },
+    "truncated": false,
+    "latency": 26.618841648101807,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "マツモトキヨシ上野店",
+        "type": "merchant",
+        "confidence": 0.736,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月03日 17:00",
+        "type": "date",
+        "confidence": 0.602,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,916",
+        "type": "total",
+        "confidence": 0.791,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥174",
+        "type": "tax",
+        "confidence": 0.979,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.974,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.965,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.986,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ティッシュ 5箱",
+        "type": "line_items",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_14_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "セブン-イレブン 秋葉原駅前店",
+        "confidence": 0.952,
+        "candidates": [
+          [
+            "セブン-イレブン 秋葉原駅前店",
+            0.952
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月09日 08:20",
+        "confidence": 0.944,
+        "candidates": [
+          [
+            "2026年12月09日 08:20",
+            0.944
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥708",
+        "confidence": 0.993,
+        "candidates": [
+          [
+            "¥708",
+            0.993
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥52",
+        "confidence": 0.996,
+        "candidates": [
+          [
+            "¥52",
+            0.996
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "サンドイッチ ハム",
+          "のど飴",
+          "チョコレート"
+        ],
+        "confidences": [
+          0.983,
+          0.996,
+          0.998
+        ],
+        "confidence": 0.9923333333333333,
+        "candidates": [
+          [
+            "サンドイッチ ハム",
+            0.983
+          ],
+          [
+            "のど飴",
+            0.996
+          ],
+          [
+            "チョコレート",
+            0.998
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 536,
+      "cost": 2.68e-05
+    },
+    "truncated": false,
+    "latency": 21.73888850212097,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "セブン-イレブン 秋葉原駅前店",
+        "type": "merchant",
+        "confidence": 0.952,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月09日 08:20",
+        "type": "date",
+        "confidence": 0.944,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥708",
+        "type": "total",
+        "confidence": 0.993,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥52",
+        "type": "tax",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "サンドイッチ ハム",
+        "type": "line_items",
+        "confidence": 0.983,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "のど飴",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "チョコレート",
+        "type": "line_items",
+        "confidence": 0.998,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_15_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ユニクロ 銀座店",
+        "confidence": 0.847,
+        "candidates": [
+          [
+            "ユニクロ 銀座店",
+            0.847
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月04日 12:02",
+        "confidence": 0.876,
+        "candidates": [
+          [
+            "2026年12月04日 12:02",
+            0.876
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,000",
+        "confidence": 0.511,
+        "candidates": [
+          [
+            "¥1,000",
+            0.511
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥55",
+        "confidence": 0.994,
+        "candidates": [
+          [
+            "¥55",
+            0.994
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "唐揚げ弁当",
+          "おにぎり 鮭"
+        ],
+        "confidences": [
+          0.997,
+          0.974
+        ],
+        "confidence": 0.9855,
+        "candidates": [
+          [
+            "唐揚げ弁当",
+            0.997
+          ],
+          [
+            "おにぎり 鮭",
+            0.974
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 656,
+      "cost": 3.2800000000000004e-05
+    },
+    "truncated": false,
+    "latency": 3.479212522506714,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ユニクロ 銀座店",
+        "type": "merchant",
+        "confidence": 0.847,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月04日 12:02",
+        "type": "date",
+        "confidence": 0.876,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,000",
+        "type": "total",
+        "confidence": 0.511,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥55",
+        "type": "tax",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.974,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_16_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ユニクロ 銀座店",
+        "confidence": 0.739,
+        "candidates": [
+          [
+            "ユニクロ 銀座店",
+            0.739
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月08日 16:34",
+        "confidence": 0.927,
+        "candidates": [
+          [
+            "2026年12月08日 16:34",
+            0.927
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,676",
+        "confidence": 0.697,
+        "candidates": [
+          [
+            "¥1,676",
+            0.697
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥152",
+        "confidence": 0.996,
+        "candidates": [
+          [
+            "¥152",
+            0.996
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "おにぎり 鮭",
+          "緑茶 500ml",
+          "のど飴",
+          "ボールペン",
+          "カフェラテ",
+          "唐揚げ弁当"
+        ],
+        "confidences": [
+          0.963,
+          0.991,
+          0.997,
+          0.999,
+          0.997,
+          0.999
+        ],
+        "confidence": 0.991,
+        "candidates": [
+          [
+            "おにぎり 鮭",
+            0.963
+          ],
+          [
+            "緑茶 500ml",
+            0.991
+          ],
+          [
+            "のど飴",
+            0.997
+          ],
+          [
+            "ボールペン",
+            0.999
+          ],
+          [
+            "カフェラテ",
+            0.997
+          ],
+          [
+            "唐揚げ弁当",
+            0.999
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 600,
+      "cost": 3e-05
+    },
+    "truncated": false,
+    "latency": 7.155621767044067,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ユニクロ 銀座店",
+        "type": "merchant",
+        "confidence": 0.739,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月08日 16:34",
+        "type": "date",
+        "confidence": 0.927,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,676",
+        "type": "total",
+        "confidence": 0.697,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥152",
+        "type": "tax",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "おにぎり 鮭",
+        "type": "line_items",
+        "confidence": 0.963,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "緑茶 500ml",
+        "type": "line_items",
+        "confidence": 0.991,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "のど飴",
+        "type": "line_items",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "カフェラテ",
+        "type": "line_items",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_17_clean.png",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ユニクロ 銀座店",
+        "confidence": 0.979,
+        "candidates": [
+          [
+            "ユニクロ 銀座店",
+            0.979
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月03日 14:07",
+        "confidence": 0.994,
+        "candidates": [
+          [
+            "2026年12月03日 14:07",
+            0.994
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥2,346",
+        "confidence": 0.934,
+        "candidates": [
+          [
+            "¥2,346",
+            0.934
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥213",
+        "confidence": 0.996,
+        "candidates": [
+          [
+            "¥213",
+            0.996
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "カフェラテ",
+          "唐揚げ弁当",
+          "牛めし 並",
+          "ヘアゴム",
+          "ミネラルウォーター",
+          "ティッシュ 5箱"
+        ],
+        "confidences": [
+          0.992,
+          0.999,
+          0.989,
+          0.999,
+          0.958,
+          0.996
+        ],
+        "confidence": 0.9888333333333333,
+        "candidates": [
+          [
+            "カフェラテ",
+            0.992
+          ],
+          [
+            "唐揚げ弁当",
+            0.999
+          ],
+          [
+            "牛めし 並",
+            0.989
+          ],
+          [
+            "ヘアゴム",
+            0.999
+          ],
+          [
+            "ミネラルウォーター",
+            0.958
+          ],
+          [
+            "ティッシュ 5箱",
+            0.996
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 600,
+      "cost": 3e-05
+    },
+    "truncated": false,
+    "latency": 14.511547327041626,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ユニクロ 銀座店",
+        "type": "merchant",
+        "confidence": 0.979,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月03日 14:07",
+        "type": "date",
+        "confidence": 0.994,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥2,346",
+        "type": "total",
+        "confidence": 0.934,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥213",
+        "type": "tax",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "カフェラテ",
+        "type": "line_items",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "唐揚げ弁当",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "牛めし 並",
+        "type": "line_items",
+        "confidence": 0.989,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.958,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ティッシュ 5箱",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_18_lowres.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "マツモトキヨシ上野店",
+        "confidence": 0.835,
+        "candidates": [
+          [
+            "マツモトキヨシ上野店",
+            0.835
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月11日 12:50",
+        "confidence": 0.942,
+        "candidates": [
+          [
+            "2026年12月11日 12:50",
+            0.942
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,458",
+        "confidence": 0.909,
+        "candidates": [
+          [
+            "¥1,458",
+            0.909
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥108",
+        "confidence": 0.996,
+        "candidates": [
+          [
+            "¥108",
+            0.996
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ボールペン",
+          "緑茶 500ml",
+          "カフェラテ",
+          "ティッシュ 5箱",
+          "ヘアゴム"
+        ],
+        "confidences": [
+          0.996,
+          0.965,
+          0.995,
+          0.997,
+          0.999
+        ],
+        "confidence": 0.9904,
+        "candidates": [
+          [
+            "ボールペン",
+            0.996
+          ],
+          [
+            "緑茶 500ml",
+            0.965
+          ],
+          [
+            "カフェラテ",
+            0.995
+          ],
+          [
+            "ティッシュ 5箱",
+            0.997
+          ],
+          [
+            "ヘアゴム",
+            0.999
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 584,
+      "cost": 2.92e-05
+    },
+    "truncated": false,
+    "latency": 9.632206916809082,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "マツモトキヨシ上野店",
+        "type": "merchant",
+        "confidence": 0.835,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月11日 12:50",
+        "type": "date",
+        "confidence": 0.942,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,458",
+        "type": "total",
+        "confidence": 0.909,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥108",
+        "type": "tax",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 0.996,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "緑茶 500ml",
+        "type": "line_items",
+        "confidence": 0.965,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "カフェラテ",
+        "type": "line_items",
+        "confidence": 0.995,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ティッシュ 5箱",
+        "type": "line_items",
+        "confidence": 0.997,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  },
+  {
+    "file": "jp_19_photo.jpg",
+    "answers": {
+      "merchant": {
+        "type": "text",
+        "value": "ローソン 新宿三丁目店",
+        "confidence": 0.631,
+        "candidates": [
+          [
+            "ローソン 新宿三丁目店",
+            0.631
+          ]
+        ]
+      },
+      "date": {
+        "type": "text",
+        "value": "2026年12月05日 22:08",
+        "confidence": 0.866,
+        "candidates": [
+          [
+            "2026年12月05日 22:08",
+            0.866
+          ]
+        ]
+      },
+      "total": {
+        "type": "text",
+        "value": "¥1,000",
+        "confidence": 0.604,
+        "candidates": [
+          [
+            "¥1,000",
+            0.604
+          ]
+        ]
+      },
+      "tax": {
+        "type": "text",
+        "value": "¥40",
+        "confidence": 0.989,
+        "candidates": [
+          [
+            "¥40",
+            0.989
+          ]
+        ]
+      },
+      "line_items": {
+        "type": "list",
+        "value": [
+          "ミネラルウォーター",
+          "ヘアゴム",
+          "ボールペン"
+        ],
+        "confidences": [
+          0.992,
+          0.999,
+          0.999
+        ],
+        "confidence": 0.9966666666666667,
+        "candidates": [
+          [
+            "ミネラルウォーター",
+            0.992
+          ],
+          [
+            "ヘアゴム",
+            0.999
+          ],
+          [
+            "ボールペン",
+            0.999
+          ]
+        ]
+      },
+      "passport_number": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      },
+      "customer_signature": {
+        "type": "text",
+        "value": null,
+        "confidence": null,
+        "candidates": []
+      }
+    },
+    "usage": {
+      "input_tokens": 676,
+      "cost": 3.38e-05
+    },
+    "truncated": false,
+    "latency": 9.992777585983276,
+    "ocr_text": null,
+    "raw_entities": [
+      {
+        "text": "ローソン 新宿三丁目店",
+        "type": "merchant",
+        "confidence": 0.631,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "2026年12月05日 22:08",
+        "type": "date",
+        "confidence": 0.866,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥1,000",
+        "type": "total",
+        "confidence": 0.604,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "¥40",
+        "type": "tax",
+        "confidence": 0.989,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ミネラルウォーター",
+        "type": "line_items",
+        "confidence": 0.992,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ヘアゴム",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      },
+      {
+        "text": "ボールペン",
+        "type": "line_items",
+        "confidence": 0.999,
+        "start": 0,
+        "end": 0,
+        "context": "Extract the receipt fields."
+      }
+    ]
+  }
+]
