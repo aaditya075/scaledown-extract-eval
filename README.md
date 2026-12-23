@@ -4,7 +4,6 @@
 I built a receipt scanner on ScaleDown Extract and tested it on 40
 synthetic receipts (20 English, 20 Japanese; clean, low-res and rotated).
 
-Full write-up: [link to your Google-style doc]
 Results of the second run: report.md
 
 ## Reproduce
